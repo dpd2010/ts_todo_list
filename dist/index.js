@@ -1,0 +1,15 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+const todoItem_1 = require("./todoItem");
+const todoCollection_1 = require("./todoCollection");
+let todos = [
+    new todoItem_1.TodoItem(1, "buy flowers"), new todoItem_1.TodoItem(2, "get shoes"), new todoItem_1.TodoItem(3, "collect tickets"), new todoItem_1.TodoItem(4, "call Darsh", true)
+];
+let collection = new todoCollection_1.TodoCollection("adam", todos);
+console.clear();
+console.log(`${collection.userName}'s Todo List`);
+//let newId: number = collection.addTodo("go for run");
+//let todoItem: TodoItem = collection.getTodoById(newId);
+//todoItem.printDetails();
+//collection.addTodo (todoItem);
+collection.getTodoItems(true).forEach(item => item.printDetails());
